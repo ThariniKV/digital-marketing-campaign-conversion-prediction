@@ -1,5 +1,11 @@
 # Digital Marketing Campaign Conversion Prediction
 
+## 🚀 Live Application
+
+Try the deployed application here:
+
+[Digital Marketing Campaign Conversion Predictor](https://digital-marketing-campaign-conversion-prediction-tharini.streamlit.app/)
+
 ## Project Overview
 This project uses Machine Learning to predict whether a customer is likely to convert based on digital marketing campaign and customer engagement data.
 
